@@ -1,0 +1,16 @@
+k141_182716	MEG_8674|Drugs|Rifampin|Rifampin-resistant_beta-subunit_of_RNA_polymerase_RpoB|RPOB	78.814	236	46	2	691	924	3336	3103	7.38e-38	156
+k141_131335	MEG_3752|Multi-compound|Drug_and_biocide_resistance|Drug_and_biocide_RND_efflux_pumps|MDTF	75.000	208	39	12	2285	2484	1374	1172	2.95e-15	84.2
+k141_56827	MEG_6535|Biocides|Multi-biocide_resistance|Multi-biocide_ABC_efflux_pump|SMRA	100.000	28	0	0	639	666	1173	1200	1.13e-06	52.8
+k141_183415	MEG_2654|Metals|Copper_resistance|Copper_resistance_protein|DNAK	80.973	226	38	5	878	1099	307	531	2.42e-43	174
+k141_97824	MEG_6546|Biocides|Peroxide_resistance|peroxide_resistance_protein|SODB	84.397	141	19	3	195	334	184	322	1.50e-31	135
+k141_120329	MEG_8674|Drugs|Rifampin|Rifampin-resistant_beta-subunit_of_RNA_polymerase_RpoB|RPOB	80.756	291	44	9	551	835	3016	3300	1.14e-55	217
+k141_165342	MEG_5814|Metals|Arsenic_resistance|Arsenic_resistance_protein|PSTB	72.340	188	46	5	252	436	644	460	2.46e-07	54.7
+k141_27805	MEG_6153|Multi-compound|Biocide_and_metal_resistance|Biocide_and_metal_resistance_protein|RUVB	82.143	168	30	0	19246	19413	333	166	6.88e-33	145
+k141_5956	MEG_6053|Metals|Multi-metal_resistance|Multi-metal_resistance_protein|RECGM	80.800	125	24	0	495	619	1633	1757	2.63e-20	99.0
+k141_95583	MEG_2654|Metals|Copper_resistance|Copper_resistance_protein|DNAK	82.110	218	34	4	444	657	316	532	8.55e-46	182
+k141_25240	MEG_2143|Metals|Copper_resistance|Copper_resistance_protein|CTPV	92.500	40	1	2	425	463	1399	1361	7.82e-08	56.5
+k141_2645	MEG_8674|Drugs|Rifampin|Rifampin-resistant_beta-subunit_of_RNA_polymerase_RpoB|RPOB	82.110	218	39	0	395	612	3253	3036	1.71e-47	187
+k141_166649	MEG_3912|Multi-compound|Drug_and_biocide_resistance|Drug_and_biocide_RND_efflux_pumps|MEXF	100.000	29	0	0	496	524	1216	1244	3.81e-07	54.7
+k141_55060	MEG_7256|Drugs|MLS|MLS_resistance_ABC_efflux_pumps|TLRC	94.444	36	2	0	662	697	1437	1472	6.13e-08	56.5
+k141_32700	MEG_2654|Metals|Copper_resistance|Copper_resistance_protein|DNAK	76.010	421	96	4	206	622	316	735	3.08e-55	213
+k141_107737	MEG_3912|Multi-compound|Drug_and_biocide_resistance|Drug_and_biocide_RND_efflux_pumps|MEXF	75.655	267	43	19	192	447	3054	2799	3.16e-25	113

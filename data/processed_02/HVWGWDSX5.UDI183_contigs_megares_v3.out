@@ -1,0 +1,11 @@
+k141_209886	MEG_4275|Drugs|MLS|MLS_resistance_ABC_efflux_pumps|OLEB	100.000	28	0	0	14	41	1568	1541	1.14e-06	52.8
+k141_185409	MEG_2462|Metals|Multi-metal_resistance|Multi-metal_RND_efflux_pumps|CZCA	86.905	84	11	0	211	294	1372	1455	1.07e-19	95.3
+k141_26750	MEG_2654|Metals|Copper_resistance|Copper_resistance_protein|DNAK	79.793	193	33	5	397	585	343	533	6.00e-32	135
+k141_98433	MEG_5396|Drugs|Aminocoumarins|Aminocoumarin-resistant_DNA_topoisomerases|PARY	72.251	382	86	16	426	803	420	55	5.31e-21	100
+k141_200097	MEG_6153|Multi-compound|Biocide_and_metal_resistance|Biocide_and_metal_resistance_protein|RUVB	73.968	557	121	20	4	548	1000	456	1.59e-52	204
+k141_148794	MEG_2654|Metals|Copper_resistance|Copper_resistance_protein|DNAK	75.781	256	58	4	192	445	1370	1117	5.42e-29	126
+k141_100245	MEG_6558|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|SRMB	100.000	35	0	0	115	149	1465	1499	1.33e-10	65.8
+k141_188854	MEG_3658|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|MACB	89.583	48	5	0	845	892	473	426	2.10e-09	62.1
+k141_246907	MEG_3936|Biocides|Multi-biocide_resistance|Multi-biocide_RND_efflux_pump|MEXW	97.297	37	1	0	2194	2230	2777	2741	1.14e-09	63.9
+k141_208129	MEG_4275|Drugs|MLS|MLS_resistance_ABC_efflux_pumps|OLEB	92.308	39	3	0	692	730	635	673	1.23e-07	56.5
+k141_24693	MEG_6546|Biocides|Peroxide_resistance|peroxide_resistance_protein|SODB	84.397	141	19	3	326	465	322	184	6.66e-32	135

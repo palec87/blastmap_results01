@@ -1,0 +1,8 @@
+k141_372652	MEG_3890|Metals|Mercury_resistance|Mercury_resistance_protein|MERT	81.461	356	45	1	228	562	1	356	4.19e-73	272
+k141_153894	MEG_3917|Multi-compound|Drug_and_biocide_resistance|Drug_and_biocide_RND_efflux_pumps|MEXK	77.907	516	112	2	1	515	964	450	1.36e-87	320
+k141_128663	MEG_6141|Biocides|Multi-biocide_resistance|Multi-biocide_resistance_regulator|RPOS	97.059	34	1	0	413	446	493	460	1.19e-08	58.4
+k141_140629	MEG_3912|Multi-compound|Drug_and_biocide_resistance|Drug_and_biocide_RND_efflux_pumps|MEXF	74.528	212	42	7	323	528	2680	2885	7.71e-16	82.4
+k141_283866	MEG_8674|Drugs|Rifampin|Rifampin-resistant_beta-subunit_of_RNA_polymerase_RpoB|RPOB	78.448	116	25	0	486	601	1711	1826	4.71e-14	76.8
+k141_160703	MEG_8638|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|POXT	92.105	38	2	1	713	749	575	538	3.19e-06	52.8
+k141_236890	MEG_684|Multi-compound|Drug_and_biocide_resistance|Drug_and_biocide_RND_efflux_pumps|ADEG	100.000	28	0	0	1	28	1211	1238	6.56e-07	52.8
+k141_65644	MEG_4275|Drugs|MLS|MLS_resistance_ABC_efflux_pumps|OLEB	97.143	35	1	0	574	608	1534	1568	4.42e-09	60.2

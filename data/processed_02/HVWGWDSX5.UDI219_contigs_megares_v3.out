@@ -1,0 +1,16 @@
+k141_12167	MEG_5814|Metals|Arsenic_resistance|Arsenic_resistance_protein|PSTB	94.444	36	2	0	209	244	644	609	4.67e-08	56.5
+k141_4883	MEG_3842|Metals|Mercury_resistance|Mercury_resistance_protein|MERA	86.243	756	104	0	1	756	924	1679	0.0	821
+k141_9778	MEG_2003|Metals|Multi-metal_resistance|Multi-metal_resistance_protein|CNRA	83.668	398	65	0	6	403	2126	1729	2.97e-104	375
+k141_28329	MEG_3842|Metals|Mercury_resistance|Mercury_resistance_protein|MERA	85.216	487	64	8	34	516	1470	988	7.52e-140	494
+k141_22801	MEG_6546|Biocides|Peroxide_resistance|peroxide_resistance_protein|SODB	83.099	568	80	12	7	566	16	575	1.53e-142	503
+k141_28443	MEG_7837|Biocides|Multi-biocide_resistance|Multi-biocide_resistance_protein|YJCG	80.822	146	22	6	343	485	481	623	3.89e-24	110
+k141_27833	MEG_3903|Multi-compound|Drug_and_biocide_resistance|Drug_and_biocide_RND_efflux_pumps|MEXB	86.429	140	17	2	390	528	2602	2740	5.50e-37	152
+k141_25491	MEG_6527|Multi-compound|Drug_and_biocide_resistance|Drug_and_biocide_RND_efflux_pumps|SME	73.158	190	47	4	384	571	2846	2659	7.78e-11	65.8
+k141_28696	MEG_2467|Metals|Multi-metal_resistance|Multi-metal_RND_efflux_regulator|CZCCM	99.813	534	1	0	1	534	540	7	0.0	981
+k141_15797	MEG_4111|Metals|Multi-metal_resistance|Multi-metal_resistance_protein|NCCA	80.996	542	103	0	1	542	853	1394	6.38e-121	431
+k141_2136	MEG_2468|Metals|Multi-metal_resistance|Multi-metal_RND_efflux_regulator|CZCCM	100.000	146	0	0	1630	1775	1	146	4.90e-72	270
+k141_22451	MEG_2464|Metals|Multi-metal_resistance|Multi-metal_RND_efflux_pumps|CZCB	100.000	715	0	0	1	715	853	139	0.0	1321
+k141_748	MEG_2462|Metals|Multi-metal_resistance|Multi-metal_RND_efflux_pumps|CZCA	100.000	716	0	0	1	716	2172	2887	0.0	1323
+k141_17709	MEG_3840|Metals|Mercury_resistance|Mercury_resistance_protein|MERA	79.954	863	157	15	2208	3062	1	855	2.03e-177	621
+k141_29027	MEG_7667|Drugs|betalactams|Class_A_betalactamases|VEB	100.000	93	0	0	325	417	974	1066	6.75e-43	172
+k141_7230	MEG_4111|Metals|Multi-metal_resistance|Multi-metal_resistance_protein|NCCA	82.935	627	107	0	1	627	857	231	1.93e-161	566

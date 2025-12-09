@@ -1,0 +1,8 @@
+k141_281876	MEG_6173|Multi-compound|Drug_and_biocide_resistance|Drug_and_biocide_RND_efflux_pumps|SDEB	90.909	44	4	0	4566	4609	550	593	7.75e-08	60.2
+k141_457198	MEG_8674|Drugs|Rifampin|Rifampin-resistant_beta-subunit_of_RNA_polymerase_RpoB|RPOB	85.000	240	32	4	273	510	3252	3015	1.87e-63	241
+k141_540007	MEG_4078|Drugs|Multi-drug_resistance|Multi-drug_RND_efflux_regulator|MTRAD	93.617	47	3	0	1103	1149	292	338	4.54e-12	71.3
+k141_353465	MEG_8207|Drugs|betalactams|Class_A_betalactamases|KPC	100.000	28	0	0	317	344	827	800	3.56e-07	52.8
+k141_167005	MEG_3912|Multi-compound|Drug_and_biocide_resistance|Drug_and_biocide_RND_efflux_pumps|MEXF	85.075	67	10	0	257	323	297	363	3.58e-12	69.4
+k141_355873	MEG_8674|Drugs|Rifampin|Rifampin-resistant_beta-subunit_of_RNA_polymerase_RpoB|RPOB	89.394	132	14	0	338	469	3076	3207	1.69e-41	167
+k141_295178	MEG_3917|Multi-compound|Drug_and_biocide_resistance|Drug_and_biocide_RND_efflux_pumps|MEXK	77.239	268	53	6	1	264	2782	3045	1.08e-36	150
+k141_485283	MEG_8674|Drugs|Rifampin|Rifampin-resistant_beta-subunit_of_RNA_polymerase_RpoB|RPOB	81.871	171	31	0	4877	5047	2644	2814	1.43e-33	145

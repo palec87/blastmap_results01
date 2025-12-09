@@ -1,0 +1,12 @@
+k141_143164	MEG_3843|Metals|Mercury_resistance|Mercury_resistance_protein|MERA	91.816	501	41	0	1	501	250	750	0.0	699
+k141_15572	MEG_8690|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|SALD	100.000	28	0	0	223	250	463	490	8.34e-07	52.8
+k141_100987	MEG_7257|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|TLRCM	97.222	36	1	0	849	884	601	566	2.17e-09	62.1
+k141_238257	MEG_3434|Drugs|Rifampin|Monooxygenase|IRI	97.059	34	1	0	78	111	884	917	1.76e-08	58.4
+k141_180306	MEG_2435|Drugs|betalactams|Class_A_betalactamases|CTX	85.584	437	61	2	137	571	1	437	1.10e-128	457
+k141_13539	MEG_8638|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|POXT	92.105	38	2	1	816	852	575	538	9.42e-07	52.8
+k141_107695	MEG_2071|Metals|Copper_resistance|Copper_resistance_regulator|COPR	89.931	288	29	0	1	288	288	1	4.53e-103	372
+k141_110847	MEG_8674|Drugs|Rifampin|Rifampin-resistant_beta-subunit_of_RNA_polymerase_RpoB|RPOB	85.470	117	17	0	228	344	1723	1839	4.65e-28	122
+k141_114403	MEG_3837|Metals|Mercury_resistance|Mercury_resistance_protein|MERA	86.364	66	3	4	404	466	454	392	1.89e-11	67.6
+k141_260612	MEG_2378|Drugs|betalactams|Class_A_betalactamases|CTX	85.091	275	41	0	378	652	650	924	1.06e-75	281
+k141_45489	MEG_2718|Multi-compound|Drug_and_biocide_resistance|Drug_and_biocide_RND_efflux_pumps|EMHC	76.444	225	51	2	361	584	839	1062	1.76e-27	121
+k141_18137	MEG_2435|Drugs|betalactams|Class_A_betalactamases|CTX	85.771	253	36	0	1751	2003	552	300	1.99e-71	268

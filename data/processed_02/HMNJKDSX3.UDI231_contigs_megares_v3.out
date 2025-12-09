@@ -1,0 +1,14 @@
+k141_193257	MEG_2654|Metals|Copper_resistance|Copper_resistance_protein|DNAK	79.346	489	95	5	3810	4295	924	1409	9.52e-92	339
+k141_377671	MEG_8639|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|POXT	100.000	29	0	0	4546	4574	103	131	3.06e-06	54.7
+k141_143561	MEG_8674|Drugs|Rifampin|Rifampin-resistant_beta-subunit_of_RNA_polymerase_RpoB|RPOB	86.111	72	10	0	16	87	3137	3066	9.34e-15	78.7
+k141_51853	MEG_684|Multi-compound|Drug_and_biocide_resistance|Drug_and_biocide_RND_efflux_pumps|ADEG	100.000	29	0	0	206	234	1238	1210	2.46e-07	54.7
+k141_69003	MEG_2664|Multi-compound|Biocide_and_metal_resistance|Biocide_and_metal_resistance_protein|DPSA	84.545	110	14	3	699	806	126	234	1.16e-22	106
+k141_194822	MEG_396|Metals|Iron_resistance|Iron_resistance_protein|ACN	71.860	430	97	19	55	472	1410	1827	7.04e-22	102
+k141_170374	MEG_2654|Metals|Copper_resistance|Copper_resistance_protein|DNAK	76.667	180	40	2	162	340	470	292	2.12e-20	99.0
+k141_388036	MEG_3890|Metals|Mercury_resistance|Mercury_resistance_protein|MERT	85.356	239	35	0	487	725	1	239	1.00e-65	248
+k141_430566	MEG_8638|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|POXT	92.105	38	2	1	491	527	575	538	3.03e-06	52.8
+k141_397230	MEG_2654|Metals|Copper_resistance|Copper_resistance_protein|DNAK	76.786	168	37	2	464	630	292	458	5.69e-19	93.5
+k141_339229	MEG_8207|Drugs|betalactams|Class_A_betalactamases|KPC	100.000	31	0	0	288	318	831	801	5.95e-08	58.4
+k141_80769	MEG_1491|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|CARA	100.000	33	0	0	441	473	1467	1499	1.10e-09	62.1
+k141_241056	MEG_2654|Metals|Copper_resistance|Copper_resistance_protein|DNAK	76.536	179	42	0	5182	5360	470	292	1.18e-19	99.0
+k141_308151	MEG_7256|Drugs|MLS|MLS_resistance_ABC_efflux_pumps|TLRC	90.000	40	4	0	688	727	569	530	2.05e-06	52.8

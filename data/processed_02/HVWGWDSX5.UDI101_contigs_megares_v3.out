@@ -1,0 +1,11 @@
+k141_308639	MEG_7256|Drugs|MLS|MLS_resistance_ABC_efflux_pumps|TLRC	97.143	35	1	0	1107	1141	1132	1166	7.49e-09	60.2
+k141_216411	MEG_3890|Metals|Mercury_resistance|Mercury_resistance_protein|MERT	76.285	603	109	12	272	847	1	596	2.34e-78	291
+k141_110305	MEG_7674|Multi-compound|Drug_and_biocide_resistance|Drug_and_biocide_RND_efflux_pumps|VEXH	81.579	76	14	0	335	410	2783	2708	2.50e-10	63.9
+k141_339546	MEG_3646|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|LSAB	100.000	31	0	0	1407	1437	422	452	1.82e-07	58.4
+k141_205187	MEG_6153|Multi-compound|Biocide_and_metal_resistance|Biocide_and_metal_resistance_protein|RUVB	80.357	168	33	0	17960	18127	166	333	8.26e-28	128
+k141_145190	MEG_2654|Metals|Copper_resistance|Copper_resistance_protein|DNAK	78.333	540	107	10	4	538	778	244	1.28e-93	340
+k141_173040	MEG_715|Metals|Arsenic_resistance|Arsenite_oxidase_regulator|AIOR	100.000	30	0	0	90	119	714	685	4.70e-08	56.5
+k141_340959	MEG_1491|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|CARA	97.368	38	0	1	1564	1601	566	602	1.02e-09	63.9
+k141_301282	MEG_8674|Drugs|Rifampin|Rifampin-resistant_beta-subunit_of_RNA_polymerase_RpoB|RPOB	83.824	204	33	0	145	348	3069	3272	1.09e-49	195
+k141_333956	MEG_3936|Biocides|Multi-biocide_resistance|Multi-biocide_RND_efflux_pump|MEXW	79.762	84	17	0	506	589	2769	2686	2.11e-09	62.1
+k141_153172	MEG_2654|Metals|Copper_resistance|Copper_resistance_protein|DNAK	75.887	423	90	12	11642	12058	993	1409	1.01e-51	206

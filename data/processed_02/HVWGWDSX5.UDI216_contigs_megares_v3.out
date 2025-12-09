@@ -1,0 +1,16 @@
+k141_610862	MEG_8639|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|POXT	100.000	29	0	0	2401	2429	103	131	1.46e-06	54.7
+k141_710241	MEG_3646|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|LSAB	100.000	31	0	0	21685	21715	452	422	1.19e-06	58.4
+k141_384765	MEG_6546|Biocides|Peroxide_resistance|peroxide_resistance_protein|SODB	74.674	383	85	10	95	471	184	560	5.07e-39	159
+k141_271653	MEG_396|Metals|Iron_resistance|Iron_resistance_protein|ACN	71.956	271	69	7	129	396	1668	1402	5.05e-13	73.1
+k141_499151	MEG_8674|Drugs|Rifampin|Rifampin-resistant_beta-subunit_of_RNA_polymerase_RpoB|RPOB	79.512	737	134	13	144	866	2077	2810	5.63e-144	508
+k141_357129	MEG_6535|Biocides|Multi-biocide_resistance|Multi-biocide_ABC_efflux_pump|SMRA	84.524	84	13	0	293	376	1590	1507	2.62e-16	84.2
+k141_529070	MEG_684|Multi-compound|Drug_and_biocide_resistance|Drug_and_biocide_RND_efflux_pumps|ADEG	100.000	29	0	0	281	309	1238	1210	1.95e-07	54.7
+k141_714471	MEG_2654|Metals|Copper_resistance|Copper_resistance_protein|DNAK	76.774	155	36	0	1614	1768	458	304	5.28e-17	87.9
+k141_561492	MEG_4090|Drugs|Mupirocin|Mupirocin-resistant_isoleucyl-tRNA_synthetase|MUPA	83.077	65	9	2	826	889	884	947	2.06e-08	58.4
+k141_194389	MEG_396|Metals|Iron_resistance|Iron_resistance_protein|ACN	75.355	422	94	8	4	420	638	222	2.52e-49	195
+k141_180726	MEG_3890|Metals|Mercury_resistance|Mercury_resistance_protein|MERT	85.356	239	35	0	508	746	1	239	9.99e-66	248
+k141_395072	MEG_4275|Drugs|MLS|MLS_resistance_ABC_efflux_pumps|OLEB	97.143	35	1	0	317	351	635	669	3.39e-09	60.2
+k141_324883	MEG_2654|Metals|Copper_resistance|Copper_resistance_protein|DNAK	76.190	168	38	2	471	637	292	458	2.22e-17	87.9
+k141_310708	MEG_7257|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|TLRCM	90.909	44	2	2	158	201	560	601	2.14e-08	58.4
+k141_354038	MEG_6558|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|SRMB	90.909	44	3	1	831	874	1506	1464	3.44e-08	58.4
+k141_283390	MEG_396|Metals|Iron_resistance|Iron_resistance_protein|ACN	71.926	431	95	21	195	612	1827	1410	1.17e-21	102

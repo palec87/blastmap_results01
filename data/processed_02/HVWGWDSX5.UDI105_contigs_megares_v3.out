@@ -1,0 +1,7 @@
+k141_192861	MEG_3844|Metals|Mercury_resistance|Mercury_resistance_protein|MERA	96.970	33	0	1	363	395	452	421	1.58e-07	54.7
+k141_91506	MEG_7257|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|TLRCM	97.297	37	1	0	55	91	601	565	3.24e-10	63.9
+k141_15662	MEG_7257|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|TLRCM	93.182	44	1	2	408	451	601	560	2.57e-10	63.9
+k141_72170	MEG_7256|Drugs|MLS|MLS_resistance_ABC_efflux_pumps|TLRC	81.633	98	14	4	215	310	477	572	1.31e-14	78.7
+k141_194721	MEG_4378|Drugs|Tetracyclines|Tetracycline_resistance_ribosomal_protection_proteins|OTRA	100.000	32	0	0	886	917	399	368	8.81e-09	60.2
+k141_161856	MEG_2141|Metals|Copper_resistance|Copper_resistance_protein|CTPG	85.714	70	10	0	356	425	2008	1939	1.34e-13	75.0
+k141_106435	MEG_8674|Drugs|Rifampin|Rifampin-resistant_beta-subunit_of_RNA_polymerase_RpoB|RPOB	79.812	213	43	0	89	301	3249	3037	6.50e-38	156

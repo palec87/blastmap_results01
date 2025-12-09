@@ -1,0 +1,16 @@
+k141_56260	MEG_2440|Metals|Copper_resistance|Copper_resistance_protein|CUEO	80.952	147	22	6	79	222	579	722	2.10e-24	111
+k141_228989	MEG_6154|Metals|Multi-metal_resistance|Multi-metal_resistance_protein|RUVBM	72.297	296	78	4	618	911	258	551	1.04e-17	89.8
+k141_101119	MEG_1491|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|CARA	97.368	38	0	1	364	401	566	602	4.97e-10	63.9
+k141_281883	MEG_7257|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|TLRCM	97.222	36	1	0	564	599	601	566	4.97e-09	62.1
+k141_149408	MEG_7256|Drugs|MLS|MLS_resistance_ABC_efflux_pumps|TLRC	96.875	32	1	0	58	89	542	573	1.99e-07	54.7
+k141_141514	MEG_8690|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|SALD	100.000	28	0	0	546	573	490	463	1.20e-06	52.8
+k141_125581	MEG_684|Multi-compound|Drug_and_biocide_resistance|Drug_and_biocide_RND_efflux_pumps|ADEG	100.000	29	0	0	888	916	1210	1238	4.12e-07	54.7
+k141_298721	MEG_3917|Multi-compound|Drug_and_biocide_resistance|Drug_and_biocide_RND_efflux_pumps|MEXK	80.389	1132	202	19	9	1130	1127	6	0.0	843
+k141_175071	MEG_2378|Drugs|betalactams|Class_A_betalactamases|CTX	84.514	381	59	0	1	381	544	924	8.29e-105	377
+k141_175075	MEG_3898|Metals|Mercury_resistance|Mercury_resistance_protein|MERT	83.645	214	31	4	122	333	212	1	7.62e-51	198
+k141_107230	MEG_2716|Biocides|Multi-biocide_resistance|Multi-biocide_RND_efflux_pump|EMHB	72.177	611	150	19	10	610	1189	589	6.16e-42	169
+k141_95490	MEG_2435|Drugs|betalactams|Class_A_betalactamases|CTX	86.090	532	73	1	1	532	44	574	3.49e-163	571
+k141_47737	MEG_6524|Multi-compound|Drug_and_biocide_resistance|Drug_and_biocide_RND_efflux_pumps|SME	91.270	126	11	0	376	501	375	250	4.18e-43	172
+k141_200470	MEG_3917|Multi-compound|Drug_and_biocide_resistance|Drug_and_biocide_RND_efflux_pumps|MEXK	86.976	453	57	2	440	891	3057	2606	4.74e-144	508
+k141_369147	MEG_3837|Metals|Mercury_resistance|Mercury_resistance_protein|MERA	76.327	697	157	8	11	703	1110	418	2.37e-101	366
+k141_329159	MEG_7667|Drugs|betalactams|Class_A_betalactamases|VEB	100.000	93	0	0	90	182	974	1066	1.00e-42	172

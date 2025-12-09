@@ -1,0 +1,17 @@
+k141_387344	MEG_2439|Metals|Multi-metal_resistance|Multi-metal_resistance_protein|CUEA	75.419	179	35	9	320	494	1304	1477	1.63e-14	78.7
+k141_206775	MEG_1185|Multi-compound|Drug_and_biocide_resistance|Drug_and_biocide_RND_efflux_pumps|AXY	85.915	71	10	0	66	136	1174	1244	2.84e-14	76.8
+k141_259922	MEG_6153|Multi-compound|Biocide_and_metal_resistance|Biocide_and_metal_resistance_protein|RUVB	80.357	168	33	0	258	425	333	166	9.98e-30	128
+k141_79882	MEG_8638|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|POXT	92.105	38	2	1	1597	1633	575	538	5.99e-06	52.8
+k141_390517	MEG_2654|Metals|Copper_resistance|Copper_resistance_protein|DNAK	74.308	506	112	16	3	497	291	789	6.40e-51	198
+k141_184366	MEG_4102|Drugs|Multi-drug_resistance|Multi-drug_RND_efflux_pumps|MUXC	77.246	167	24	12	220	379	1233	1074	4.35e-17	86.1
+k141_314318	MEG_3882|Metals|Mercury_resistance|Mercury_resistance_regulator|MERR	86.957	368	48	0	203	570	1	368	6.68e-116	414
+k141_315466	MEG_2654|Metals|Copper_resistance|Copper_resistance_protein|DNAK	78.889	180	38	0	41	220	291	470	2.82e-28	122
+k141_225221	MEG_5814|Metals|Arsenic_resistance|Arsenic_resistance_protein|PSTB	76.596	141	30	3	649	787	512	651	2.25e-13	75.0
+k141_148162	MEG_3890|Metals|Mercury_resistance|Mercury_resistance_protein|MERT	77.983	595	100	14	37	605	1	590	9.53e-95	344
+k141_509648	MEG_8674|Drugs|Rifampin|Rifampin-resistant_beta-subunit_of_RNA_polymerase_RpoB|RPOB	79.567	323	52	4	1	310	2685	2364	2.96e-57	219
+k141_329505	MEG_6558|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|SRMB	79.279	111	15	8	1593	1699	1571	1465	1.69e-11	71.3
+k141_187941	MEG_3647|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|LSAC	94.286	35	2	0	66	100	502	536	1.79e-07	54.7
+k141_331093	MEG_3890|Metals|Mercury_resistance|Mercury_resistance_protein|MERT	80.663	362	49	5	110	450	1	362	7.83e-70	261
+k141_357699	MEG_2479|Metals|Multi-metal_resistance|Multi-metal_RND_efflux_pumps|CZRA	85.345	116	17	0	124	239	3047	2932	1.30e-26	121
+k141_10266	MEG_3936|Biocides|Multi-biocide_resistance|Multi-biocide_RND_efflux_pump|MEXW	83.133	83	12	2	93	174	1224	1143	3.67e-13	75.0
+k141_218873	MEG_8674|Drugs|Rifampin|Rifampin-resistant_beta-subunit_of_RNA_polymerase_RpoB|RPOB	82.133	347	56	6	35	378	3336	2993	2.31e-79	292

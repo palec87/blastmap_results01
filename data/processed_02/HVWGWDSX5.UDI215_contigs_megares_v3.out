@@ -1,0 +1,10 @@
+k141_47885	MEG_396|Metals|Iron_resistance|Iron_resistance_protein|ACN	92.308	65	3	2	57	119	2199	2135	1.19e-18	91.6
+k141_132257	MEG_6643|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|TAEA	85.915	71	10	0	434	504	1097	1027	3.61e-14	76.8
+k141_58991	MEG_6535|Biocides|Multi-biocide_resistance|Multi-biocide_ABC_efflux_pump|SMRA	100.000	28	0	0	849	876	1173	1200	1.03e-06	52.8
+k141_92342	MEG_4275|Drugs|MLS|MLS_resistance_ABC_efflux_pumps|OLEB	97.059	34	1	0	2137	2170	668	635	8.92e-08	58.4
+k141_81485	MEG_7025|Drugs|Tetracyclines|Tetracycline_resistance_MFS_efflux_pumps|TETA	97.297	37	1	0	261	297	1239	1275	5.18e-10	63.9
+k141_129288	MEG_2654|Metals|Copper_resistance|Copper_resistance_protein|DNAK	80.068	296	54	4	23	314	610	316	7.18e-56	215
+k141_52958	MEG_8725|Drugs|Glycopeptides|VanR-type_regulator|VANRS	85.714	56	8	0	64	119	310	255	5.43e-09	60.2
+k141_130744	MEG_2654|Metals|Copper_resistance|Copper_resistance_protein|DNAK	79.608	255	44	5	1	254	554	307	6.22e-44	176
+k141_80046	MEG_5396|Drugs|Aminocoumarins|Aminocoumarin-resistant_DNA_topoisomerases|PARY	73.653	334	59	25	254	571	75	395	1.43e-21	102
+k141_51146	MEG_8674|Drugs|Rifampin|Rifampin-resistant_beta-subunit_of_RNA_polymerase_RpoB|RPOB	79.121	273	51	6	835	1104	3375	3106	5.02e-46	183

@@ -1,0 +1,9 @@
+k141_172552	MEG_4276|Drugs|MLS|MLS_resistance_ABC_efflux_pumps|OLEC	85.455	55	8	0	232	286	462	516	1.31e-08	58.4
+k141_52144	MEG_2670|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|DRRA	75.943	212	43	8	414	621	335	542	7.53e-22	102
+k141_152430	MEG_8674|Drugs|Rifampin|Rifampin-resistant_beta-subunit_of_RNA_polymerase_RpoB|RPOB	81.172	239	43	2	547	784	1088	1325	1.89e-48	191
+k141_66496	MEG_2439|Metals|Multi-metal_resistance|Multi-metal_resistance_protein|CUEA	75.419	179	35	9	974	1148	1304	1477	2.42e-14	78.7
+k141_97814	MEG_4083|Multi-compound|Drug_and_biocide_resistance|Drug_and_biocide_RND_efflux_pumps|MTRD	94.872	39	2	0	173	211	2876	2838	1.05e-09	62.1
+k141_136187	MEG_1185|Multi-compound|Drug_and_biocide_resistance|Drug_and_biocide_RND_efflux_pumps|AXY	89.796	49	3	2	366	412	1243	1195	1.08e-09	62.1
+k141_53328	MEG_8674|Drugs|Rifampin|Rifampin-resistant_beta-subunit_of_RNA_polymerase_RpoB|RPOB	80.198	404	74	6	7	407	3028	3428	9.04e-81	298
+k141_127457	MEG_4365|Multi-compound|Drug_and_biocide_resistance|Drug_and_biocide_RND_efflux_pumps|OQXB	74.320	331	69	14	190	512	1484	1162	5.39e-29	126
+k141_6635	MEG_3936|Biocides|Multi-biocide_resistance|Multi-biocide_RND_efflux_pump|MEXW	83.133	83	12	2	916	997	1143	1224	4.87e-13	75.0

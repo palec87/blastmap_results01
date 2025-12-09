@@ -1,0 +1,9 @@
+k141_293408	MEG_6546|Biocides|Peroxide_resistance|peroxide_resistance_protein|SODB	83.688	141	20	3	33	172	184	322	2.28e-30	130
+k141_287962	MEG_2669|Multi-compound|Biocide_and_metal_resistance|Biocide_and_metal_resistance_protein|DPSA	84.536	97	15	0	45	141	105	201	1.64e-20	97.1
+k141_164078	MEG_7667|Drugs|betalactams|Class_A_betalactamases|VEB	100.000	93	0	0	600	692	974	1066	5.45e-43	172
+k141_298264	MEG_152|Drugs|Aminoglycosides|Aminoglycoside_N-acetyltransferases|AAC6-PRIME	100.000	29	0	0	134	162	414	386	1.17e-07	54.7
+k141_272629	MEG_2654|Metals|Copper_resistance|Copper_resistance_protein|DNAK	80.068	296	54	4	30	321	610	316	3.46e-55	215
+k141_308492	MEG_7025|Drugs|Tetracyclines|Tetracycline_resistance_MFS_efflux_pumps|TETA	97.297	37	1	0	282	318	1275	1239	1.22e-09	63.9
+k141_282903	MEG_2143|Metals|Copper_resistance|Copper_resistance_protein|CTPV	92.500	40	1	2	1065	1103	1399	1361	1.11e-07	56.5
+k141_176611	MEG_7667|Drugs|betalactams|Class_A_betalactamases|VEB	100.000	93	0	0	357	449	974	1066	1.07e-42	172
+k141_43781	MEG_2028|Metals|Copper_resistance|Copper_resistance_protein|COPA	78.261	161	35	0	405	565	340	500	1.65e-22	104

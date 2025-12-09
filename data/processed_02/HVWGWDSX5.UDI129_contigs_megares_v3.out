@@ -1,0 +1,6 @@
+k141_60280	MEG_7667|Drugs|betalactams|Class_A_betalactamases|VEB	100.000	52	0	0	1	52	1015	1066	2.79e-20	97.1
+k141_60434	MEG_3936|Biocides|Multi-biocide_resistance|Multi-biocide_RND_efflux_pump|MEXW	83.133	83	12	2	726	807	1143	1224	4.85e-13	75.0
+k141_116633	MEG_684|Multi-compound|Drug_and_biocide_resistance|Drug_and_biocide_RND_efflux_pumps|ADEG	100.000	29	0	0	238	266	1238	1210	1.58e-07	54.7
+k141_136526	MEG_8674|Drugs|Rifampin|Rifampin-resistant_beta-subunit_of_RNA_polymerase_RpoB|RPOB	80.580	345	63	4	140	482	3074	3416	3.35e-70	263
+k141_77961	MEG_692|Multi-compound|Drug_and_biocide_resistance|Drug_and_biocide_RND_efflux_pumps|ADEJ	97.143	35	1	0	114	148	2851	2885	4.28e-09	60.2
+k141_22814	MEG_4102|Drugs|Multi-drug_resistance|Multi-drug_RND_efflux_pumps|MUXC	80.583	103	18	2	26	127	1137	1036	3.12e-14	78.7

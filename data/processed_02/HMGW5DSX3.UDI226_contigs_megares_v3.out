@@ -1,0 +1,7 @@
+k141_150471	MEG_4378|Drugs|Tetracyclines|Tetracycline_resistance_ribosomal_protection_proteins|OTRA	100.000	32	0	0	171	202	399	368	4.84e-09	60.2
+k141_49112	MEG_8674|Drugs|Rifampin|Rifampin-resistant_beta-subunit_of_RNA_polymerase_RpoB|RPOB	81.383	188	33	2	175	361	3016	3202	3.59e-37	152
+k141_109835	MEG_5814|Metals|Arsenic_resistance|Arsenic_resistance_protein|PSTB	72.637	201	51	4	141	339	446	644	5.99e-10	63.9
+k141_170380	MEG_2479|Metals|Multi-metal_resistance|Multi-metal_RND_efflux_pumps|CZRA	83.251	203	34	0	254	456	1	203	1.27e-47	187
+k141_123219	MEG_1191|Multi-compound|Drug_and_biocide_and_metal_resistance|Drug_and_biocide_and_metal_RND_efflux_regulator|BAER	92.857	42	1	2	1148	1188	194	154	9.78e-09	60.2
+k141_75513	MEG_5814|Metals|Arsenic_resistance|Arsenic_resistance_protein|PSTB	94.444	36	2	0	304	339	609	644	2.77e-08	56.5
+k141_159549	MEG_6153|Multi-compound|Biocide_and_metal_resistance|Biocide_and_metal_resistance_protein|RUVB	74.722	360	77	12	9149	9501	527	175	1.45e-34	148

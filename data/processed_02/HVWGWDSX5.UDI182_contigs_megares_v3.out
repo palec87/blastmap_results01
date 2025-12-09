@@ -1,0 +1,11 @@
+k141_164076	MEG_6153|Multi-compound|Biocide_and_metal_resistance|Biocide_and_metal_resistance_protein|RUVB	80.357	168	33	0	4124	4291	333	166	2.76e-28	128
+k141_53859	MEG_3646|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|LSAB	100.000	31	0	0	689	719	422	452	4.39e-08	58.4
+k141_217132	MEG_4090|Drugs|Mupirocin|Mupirocin-resistant_isoleucyl-tRNA_synthetase|MUPA	83.077	65	9	2	3544	3607	947	884	1.15e-07	58.4
+k141_380892	MEG_2650|Metals|Multi-metal_resistance|Multi-metal_resistance_protein|DMEF	100.000	28	0	0	144	171	629	602	1.19e-06	52.8
+k141_63449	MEG_5211|Drugs|betalactams|Class_D_betalactamases|OXA	98.400	125	2	0	1144	1268	13	137	3.84e-57	220
+k141_247665	MEG_8638|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|POXT	92.105	38	2	1	1122	1158	575	538	1.83e-06	52.8
+k141_12343	MEG_7256|Drugs|MLS|MLS_resistance_ABC_efflux_pumps|TLRC	94.595	37	2	0	1	37	1472	1436	2.30e-08	58.4
+k141_137609	MEG_3647|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|LSAC	94.286	35	2	0	1903	1937	502	536	1.02e-06	54.7
+k141_12455	MEG_2654|Metals|Copper_resistance|Copper_resistance_protein|DNAK	77.778	180	38	2	211	389	470	292	3.25e-24	110
+k141_337039	MEG_7257|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|TLRCM	96.875	32	1	0	13	44	600	569	2.95e-07	54.7
+k141_167796	MEG_8638|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|POXT	94.444	36	1	1	1114	1149	536	570	5.11e-07	54.7

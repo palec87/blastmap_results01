@@ -1,0 +1,9 @@
+k141_104901	MEG_5814|Metals|Arsenic_resistance|Arsenic_resistance_protein|PSTB	94.444	36	2	0	34	69	644	609	6.83e-08	56.5
+k141_62777	MEG_7257|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|TLRCM	90.909	44	2	2	151	194	601	560	9.35e-09	58.4
+k141_182596	MEG_6558|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|SRMB	96.970	33	1	0	114	146	1191	1159	9.03e-08	56.5
+k141_107898	MEG_4378|Drugs|Tetracyclines|Tetracycline_resistance_ribosomal_protection_proteins|OTRA	100.000	32	0	0	4673	4704	399	368	4.40e-08	60.2
+k141_261360	MEG_8674|Drugs|Rifampin|Rifampin-resistant_beta-subunit_of_RNA_polymerase_RpoB|RPOB	76.582	158	26	7	2	153	2286	2134	2.34e-14	76.8
+k141_218024	MEG_6153|Multi-compound|Biocide_and_metal_resistance|Biocide_and_metal_resistance_protein|RUVB	74.722	360	77	12	72883	73235	527	175	1.03e-33	148
+k141_113086	MEG_1191|Multi-compound|Drug_and_biocide_and_metal_resistance|Drug_and_biocide_and_metal_RND_efflux_regulator|BAER	92.857	42	1	2	867	907	154	194	1.27e-08	60.2
+k141_54745	MEG_2654|Metals|Copper_resistance|Copper_resistance_protein|DNAK	76.000	275	53	9	8	274	609	340	1.96e-30	130
+k141_234144	MEG_6558|Drugs|Multi-drug_resistance|Multi-drug_ABC_efflux_pumps|SRMB	92.683	41	3	0	736	776	1199	1159	6.11e-09	60.2
